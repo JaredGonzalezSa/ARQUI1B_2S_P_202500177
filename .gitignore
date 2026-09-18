@@ -1,0 +1,13 @@
+# Ignorar binarios y archivos objeto compilados
+*.o
+*.out
+build/
+
+# Ignorar archivos temporales del sistema
+.DS_Store# Ignorar binarios y archivos objeto compilados
+*.o
+*.out
+build/
+
+# Ignorar archivos temporales del sistema
+.DS_Store
